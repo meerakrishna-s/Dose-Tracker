@@ -1,0 +1,15 @@
+# Ignore Python bytecode and cache
+__pycache__/
+*.py[cod]
+
+# Ignore virtual environment folder
+env/
+
+# Ignore environment variable files
+.env
+.env.*
+
+# Optional: editor or system files
+.vscode/
+.idea/
+.DS_Store
